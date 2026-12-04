@@ -101,7 +101,7 @@ export default function App() {
           </div>
 
           <div className="text-center text-neutral-500 dark:text-neutral-400">
-            © {new Date().getFullYear()} Imazon. All rights reserved.
+            © {new Date().getFullYear()} Imazon. All rights reserved. Made by Gaurav Ratnu
           </div>
 
           <div className="hidden sm:block" aria-hidden="true" />
