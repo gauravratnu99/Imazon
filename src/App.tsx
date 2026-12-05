@@ -90,7 +90,7 @@ export default function App() {
 
       {/* Clean Footer */}
       <footer className="border-t border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 py-8 mt-12 transition-colors duration-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-3 items-center gap-4 text-xs text-neutral-500 dark:text-neutral-400">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-[1fr_auto_1fr] items-center gap-4 text-xs text-neutral-500 dark:text-neutral-400">
           <div className="flex items-center justify-center sm:justify-start gap-2.5">
             <div className="w-7 h-7 rounded-lg bg-red-600 flex items-center justify-center text-white shadow-xs">
               <Layers className="w-4 h-4 stroke-[2.5]" />
@@ -100,7 +100,7 @@ export default function App() {
             </span>
           </div>
 
-          <div className="text-center text-neutral-500 dark:text-neutral-400">
+          <div className="text-center text-[11px] sm:text-xs text-neutral-500 dark:text-neutral-400 whitespace-nowrap">
             © {new Date().getFullYear()} Imazon. All rights reserved. Made by Gaurav Ratnu
           </div>
 
