@@ -23,12 +23,11 @@ export default function App() {
   const [theme, setTheme] = useState<ThemeMode>(() => {
     try {
       const saved = localStorage.getItem('imazon-theme');
-      if (saved === 'dark' || saved === 'light') return saved;
-      if (window.matchMedia?.('(prefers-color-scheme: dark)').matches) return 'dark';
+      if (saved === 'light' || saved === 'dark') return saved;
     } catch {
       // ignore storage errors
     }
-    return 'light';
+    return 'dark';
   });
 
   useEffect(() => {
